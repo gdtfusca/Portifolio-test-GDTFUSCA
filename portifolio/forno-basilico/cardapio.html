@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cardápio | Forno & Basilico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">✦</span>
+        <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+        <small>PIZZERIA ARTIGIANALE</small>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html" class="active">Cardápio</a>
+        <a href="index.html#historia">Nossa história</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <a href="pedido.html" class="header-button">
+        Meu carrinho 🛒 <span id="cart-count">0</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+        ☰
+    </button>
+</header>
+
+
+<main>
+
+    <section class="menu-banner">
+        <span class="eyebrow">IL NOSTRO MENU</span>
+        <h1>Um mundo de sabores.</h1>
+        <p>Escolha sua pizza favorita e prepare-se para uma experiência italiana.</p>
+    </section>
+
+
+    <section class="catalog-section">
+
+        <div class="catalog-heading">
+            <div>
+                <span class="eyebrow dark">FEITO COM AMORE</span>
+                <h2>Nosso cardápio</h2>
+            </div>
+
+            <a href="pedido.html" class="button button-green">
+                Ver meu carrinho →
+            </a>
+        </div>
+
+
+        <div class="category-filters">
+            <button class="filter-button active" data-category="todas">Todas</button>
+            <button class="filter-button" data-category="classicas">Clássicas</button>
+            <button class="filter-button" data-category="especiais">Especiais</button>
+            <button class="filter-button" data-category="doces">Doces</button>
+            <button class="filter-button" data-category="bebidas">Bebidas</button>
+        </div>
+
+
+        <div class="catalog-grid">
+
+            <article class="pizza-card product-card" data-category="classicas">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800" alt="Pizza Margherita">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">CLÁSSICA</span>
+                    <h3>Margherita</h3>
+                    <p>Molho artesanal, mozzarella, manjericão fresco e azeite.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 42,90</strong>
+                        <button class="add-button add-cart"
+                            data-name="Margherita"
+                            data-price="42.90">+</button>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="pizza-card product-card" data-category="classicas">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800" alt="Pizza Pepperoni">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">CLÁSSICA</span>
+                    <h3>Pepperoni</h3>
+                    <p>Molho de tomate, mozzarella especial e pepperoni.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 49,90</strong>
+                        <button class="add-button add-cart"
+                            data-name="Pepperoni"
+                            data-price="49.90">+</button>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="pizza-card product-card" data-category="especiais">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Pizza Quattro Formaggi">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">ESPECIAL</span>
+                    <h3>Quattro Formaggi</h3>
+                    <p>Mozzarella, gorgonzola, parmesão e provolone.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 54,90</strong>
+                        <button class="add-button add-cart"
+                            data-name="Quattro Formaggi"
+                            data-price="54.90">+</button>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="pizza-card product-card" data-category="especiais">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=800" alt="Pizza de calabresa">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">ESPECIAL</span>
+                    <h3>Calabresa da Casa</h3>
+                    <p>Calabresa artesanal, cebola roxa e orégano.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 46,90</strong>
+                        <button class="add-button add-cart"
+                            data-name="Calabresa da Casa"
+                            data-price="46.90">+</button>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="pizza-card product-card" data-category="doces">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800" alt="Pizza doce de chocolate">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">DOCE</span>
+                    <h3>Cioccolato</h3>
+                    <p>Chocolate cremoso, morangos e raspas de chocolate.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 39,90</strong>
+                        <button class="add-button add-cart"
+                            data-name="Cioccolato"
+                            data-price="39.90">+</button>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="pizza-card product-card" data-category="bebidas">
+                <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=800" alt="Refrigerante gelado">
+
+                <div class="pizza-info">
+                    <span class="pizza-tag">BEBIDA</span>
+                    <h3>Refrigerante</h3>
+                    <p>Refrigerante lata 350 ml, sabores variados.</p>
+
+                    <div class="pizza-bottom">
+                        <strong>R$ 7,00</strong>
+                        <button class="add-button add-cart"
+                            data-name="Refrigerante"
+                            data-price="7.00">+</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+
+        <div class="catalog-cart">
+            <div>
+                <strong>Já escolheu suas delícias?</strong>
+                <p>Seus produtos ficam guardados no carrinho.</p>
+            </div>
+
+            <a href="pedido.html" class="button button-red">
+                Finalizar seleção →
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">
+            <span class="logo-icon">✦</span>
+            <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+            <small>PIZZERIA ARTIGIANALE</small>
+        </a>
+        <p>Uma experiência italiana, do forno à sua casa.</p>
+    </div>
+
+    <div class="footer-links">
+        <strong>Explore</strong>
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="pedido.html">Pedidos</a>
+        <a href="contato.html">Contato</a>
+    </div>
+
+    <div class="footer-social">
+        <strong>Encontre-nos</strong>
+        <button class="social-button demo-button" data-message="Instagram fictício: esta página é uma demonstração da GDT Fusca.">Instagram ↗</button>
+        <button class="social-button demo-button" data-message="WhatsApp fictício: nenhum contato real será iniciado.">WhatsApp ↗</button>
+        <button class="social-button demo-button" data-message="As avaliações do Google são demonstrativas neste projeto.">Avalie-nos ↗</button>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Forno & Basilico. Projeto demonstrativo.</span>
+        <span>Desenvolvido por GDT Fusca ✦</span>
+    </div>
+
+</footer>
+
+
+<div class="modal" id="demo-modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+        <span class="modal-icon">✦</span>
+        <h2 id="modal-title">Só um momento!</h2>
+        <p id="modal-message">Este é apenas um modelo de portfólio.</p>
+        <button class="button button-green" id="modal-ok">Entendi!</button>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

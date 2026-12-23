@@ -1,0 +1,1151 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#173D32">
+
+    <meta name="description" content="Descubra negócios, profissionais, lojas e serviços. Valorize o comércio local e conecte-se com empreendedores da sua região.">
+
+    <title>Negócios Locais | Conectando pessoas e oportunidades</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+
+<header class="site-header">
+
+    <div class="container header-content">
+
+        <a href="../index.html" class="back-home">
+            ← Retornar à página inicial
+        </a>
+
+        <a href="#inicio" class="brand">
+            <span class="brand-icon">NL.</span>
+
+            <span class="brand-name">
+                NEGÓCIOS
+                <strong>LOCAIS</strong>
+            </span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+            <nav class="main-nav" id="nav">
+
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#negocios">Explorar negócios</a>
+                <a href="#sobre">Como funciona</a>
+
+                <a href="#cadastro" class="nav-cta">
+                    Divulgue seu negócio ↗
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="eyebrow">
+                        <span class="status-dot"></span>
+                        SUA CIDADE. SEUS NEGÓCIOS. SUAS OPORTUNIDADES.
+                    </span>
+
+                    <h1>
+                        Grandes ideias
+                        começam <span>perto de você.</span>
+                    </h1>
+
+                    <p>
+                        Descubra negócios incríveis, encontre
+                        profissionais de confiança e fortaleça
+                        quem movimenta a economia da sua região.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#negocios" class="button button-primary">
+                            Explorar negócios
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#cadastro" class="button button-outline">
+                            Quero divulgar meu negócio
+                        </a>
+
+                    </div>
+
+                    <div class="hero-note">
+
+                        <span>✳</span>
+
+                        <p>
+                            Valorizar o comércio local é investir
+                            no futuro da nossa comunidade.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="visual-card visual-card-main">
+
+                        <div class="visual-card-top">
+                            <span>DESCOBERTAS LOCAIS</span>
+                            <span>✳</span>
+                        </div>
+
+                        <div class="visual-illustration">
+                            <span class="illustration-symbol">NL.</span>
+                            <span class="illustration-caption">
+                                FEITO PERTO.
+                                FEITO COM PROPÓSITO.
+                            </span>
+                        </div>
+
+                        <div class="visual-card-bottom">
+
+                            <div>
+                                <strong>Seu próximo favorito</strong>
+                                <span>Está mais perto do que você imagina.</span>
+                            </div>
+
+                            <span class="visual-arrow">↗</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>Descubra</strong>
+                            <span>Novos negócios</span>
+                        </div>
+                    </div>
+
+
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon">↗</span>
+                        <div>
+                            <strong>Conecte-se</strong>
+                            <span>Com sua comunidade</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom container">
+
+                <span>DESCUBRA</span>
+                <span class="hero-bottom-line"></span>
+                <span>VALORIZE</span>
+                <span class="hero-bottom-line"></span>
+                <span>CONHEÇA</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUSCA -->
+
+        <section class="search-section">
+
+            <div class="container search-container">
+
+                <div class="search-heading">
+
+                    <span class="eyebrow">ENCONTRE O QUE PRECISA</span>
+
+                    <h2>
+                        O que você está procurando?
+                    </h2>
+
+                </div>
+
+                <form class="search-form" id="search-form">
+
+                    <label class="search-field">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="business-search"
+                            placeholder="Nome do negócio ou serviço..."
+                            aria-label="Buscar negócios"
+                        >
+
+                    </label>
+
+                    <label class="search-field category-search">
+
+                        <span>▦</span>
+
+                        <select id="search-category" aria-label="Categoria">
+
+                            <option value="todos">Todas as categorias</option>
+                            <option value="gastronomia">Gastronomia</option>
+                            <option value="beleza">Beleza e estética</option>
+                            <option value="servicos">Serviços</option>
+                            <option value="comercio">Comércio</option>
+                            <option value="tecnologia">Tecnologia</option>
+                            <option value="saude">Saúde e bem-estar</option>
+
+                        </select>
+
+                    </label>
+
+                    <button type="submit" class="search-button">
+                        Buscar negócios ↗
+                    </button>
+
+                </form>
+
+                <p class="search-hint" id="search-feedback">
+                    Explore possibilidades e descubra novos negócios.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+
+        <section class="categories-section section-padding" id="categorias">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">EXPLORE POSSIBILIDADES</span>
+
+                        <h2>
+                            Encontre seu próximo
+                            <span>favorito.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Diferentes talentos, serviços e experiências
+                        reunidos em um só lugar.
+                    </p>
+
+                </div>
+
+
+                <div class="categories-grid">
+
+                    <button class="category-card" data-category="gastronomia">
+
+                        <span class="category-icon">🍽️</span>
+                        <strong>Gastronomia</strong>
+                        <span>Restaurantes, cafés e muito mais</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+
+                    <button class="category-card" data-category="beleza">
+
+                        <span class="category-icon">✦</span>
+                        <strong>Beleza e estética</strong>
+                        <span>Salões, barbearias e cuidados</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+
+                    <button class="category-card" data-category="servicos">
+
+                        <span class="category-icon">⚒</span>
+                        <strong>Serviços</strong>
+                        <span>Profissionais e especialistas</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+
+                    <button class="category-card" data-category="comercio">
+
+                        <span class="category-icon">◈</span>
+                        <strong>Comércio</strong>
+                        <span>Lojas, produtos e novidades</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+
+                    <button class="category-card" data-category="tecnologia">
+
+                        <span class="category-icon">⌘</span>
+                        <strong>Tecnologia</strong>
+                        <span>Soluções e inovação</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+
+                    <button class="category-card" data-category="saude">
+
+                        <span class="category-icon">♡</span>
+                        <strong>Saúde e bem-estar</strong>
+                        <span>Cuidado e qualidade de vida</span>
+                        <span class="category-arrow">↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEGÓCIOS EM DESTAQUE -->
+
+        <section class="business-section section-padding" id="negocios">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">VITRINE LOCAL</span>
+
+                        <h2>
+                            Negócios que merecem
+                            <span>ser descobertos.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Conheça marcas, profissionais e empreendedores
+                        que fazem a diferença.
+                    </p>
+
+                </div>
+
+
+                <div class="business-filters">
+
+                    <button class="filter-button active" data-filter="todos">
+                        Todos
+                    </button>
+
+                    <button class="filter-button" data-filter="gastronomia">
+                        Gastronomia
+                    </button>
+
+                    <button class="filter-button" data-filter="beleza">
+                        Beleza
+                    </button>
+
+                    <button class="filter-button" data-filter="servicos">
+                        Serviços
+                    </button>
+
+                    <button class="filter-button" data-filter="comercio">
+                        Comércio
+                    </button>
+
+                </div>
+
+
+                <div class="business-grid" id="business-grid">
+
+
+                    <!-- NEGÓCIO 01 -->
+
+                    <article class="business-card" data-category="gastronomia">
+
+                        <div class="business-image business-image-food">
+
+                            <span class="business-tag">GASTRONOMIA</span>
+                            <span class="business-image-symbol">01</span>
+
+                        </div>
+
+                        <div class="business-info">
+
+                            <span class="business-location">
+                                📍 Exemplo de localização
+                            </span>
+
+                            <h3>Nome do restaurante</h3>
+
+                            <p>
+                                Uma experiência gastronômica
+                                para momentos especiais.
+                            </p>
+
+                            <a href="#cadastro" class="business-link">
+                                Conhecer negócio ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NEGÓCIO 02 -->
+
+                    <article class="business-card" data-category="beleza">
+
+                        <div class="business-image business-image-beauty">
+
+                            <span class="business-tag">BELEZA</span>
+                            <span class="business-image-symbol">02</span>
+
+                        </div>
+
+                        <div class="business-info">
+
+                            <span class="business-location">
+                                📍 Exemplo de localização
+                            </span>
+
+                            <h3>Studio de beleza</h3>
+
+                            <p>
+                                Cuidado, autoestima e atendimento
+                                feito com dedicação.
+                            </p>
+
+                            <a href="#cadastro" class="business-link">
+                                Conhecer negócio ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NEGÓCIO 03 -->
+
+                    <article class="business-card" data-category="servicos">
+
+                        <div class="business-image business-image-services">
+
+                            <span class="business-tag">SERVIÇOS</span>
+                            <span class="business-image-symbol">03</span>
+
+                        </div>
+
+                        <div class="business-info">
+
+                            <span class="business-location">
+                                📍 Exemplo de localização
+                            </span>
+
+                            <h3>Profissional independente</h3>
+
+                            <p>
+                                Soluções especializadas para
+                                facilitar o seu dia a dia.
+                            </p>
+
+                            <a href="#cadastro" class="business-link">
+                                Conhecer negócio ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NEGÓCIO 04 -->
+
+                    <article class="business-card" data-category="comercio">
+
+                        <div class="business-image business-image-shop">
+
+                            <span class="business-tag">COMÉRCIO</span>
+                            <span class="business-image-symbol">04</span>
+
+                        </div>
+
+                        <div class="business-info">
+
+                            <span class="business-location">
+                                📍 Exemplo de localização
+                            </span>
+
+                            <h3>Loja independente</h3>
+
+                            <p>
+                                Produtos selecionados e atendimento
+                                próximo de você.
+                            </p>
+
+                            <a href="#cadastro" class="business-link">
+                                Conhecer negócio ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div class="empty-state" id="empty-state" hidden>
+
+                    <span>⌕</span>
+
+                    <h3>Nenhum negócio encontrado.</h3>
+
+                    <p>
+                        Tente outra pesquisa ou escolha uma categoria diferente.
+                    </p>
+
+                    <button type="button" id="clear-search">
+                        Limpar pesquisa
+                    </button>
+
+                </div>
+
+
+                <div class="business-disclaimer">
+                    <span>✳</span>
+                    Os estabelecimentos exibidos são exemplos demonstrativos.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREA PARA EMPREENDEDORES -->
+
+        <section class="entrepreneur-section section-padding" id="sobre">
+
+            <div class="container entrepreneur-grid">
+
+                <div class="entrepreneur-visual">
+
+                    <div class="entrepreneur-main-card">
+
+                        <span class="entrepreneur-label">
+                            SEU NEGÓCIO MERECE DESTAQUE
+                        </span>
+
+                        <div class="entrepreneur-big-text">
+                            SEJA
+                            <span>VISTO.</span>
+                        </div>
+
+                        <div class="entrepreneur-decoration">
+                            ✳
+                        </div>
+
+                        <div class="entrepreneur-bottom">
+                            CONECTANDO IDEIAS.
+                            FORTALECENDO NEGÓCIOS.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="entrepreneur-content">
+
+                    <span class="eyebrow">PARA QUEM EMPREENDE</span>
+
+                    <h2>
+                        Seu negócio é único.
+                        Sua presença também
+                        <span>deve ser.</span>
+                    </h2>
+
+                    <p>
+                        Você trabalha duro para construir sua marca.
+                        Nós queremos ajudar mais pessoas a descobrirem
+                        o que você tem de melhor.
+                    </p>
+
+                    <div class="benefit-list">
+
+                        <div class="benefit-item">
+
+                            <span>01</span>
+
+                            <div>
+                                <strong>Mais visibilidade</strong>
+
+                                <p>
+                                    Apresente sua empresa para novos clientes.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <span>02</span>
+
+                            <div>
+                                <strong>Presença digital</strong>
+
+                                <p>
+                                    Mostre seus produtos e serviços em uma vitrine.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <span>03</span>
+
+                            <div>
+                                <strong>Novas conexões</strong>
+
+                                <p>
+                                    Facilite o contato entre sua empresa e seus clientes.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <a href="#cadastro" class="button button-primary">
+                        Quero fazer parte ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMO FUNCIONA -->
+
+        <section class="how-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">SIMPLES ASSIM</span>
+
+                    <h2>
+                        Encontrar. Conectar.
+                        <span>Valorizar.</span>
+                    </h2>
+
+                    <p>
+                        Uma experiência simples para quem procura
+                        e para quem empreende.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <article class="step-card">
+
+                        <span class="step-number">01</span>
+
+                        <span class="step-icon">⌕</span>
+
+                        <h3>Descubra</h3>
+
+                        <p>
+                            Explore categorias e encontre negócios
+                            e profissionais.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card">
+
+                        <span class="step-number">02</span>
+
+                        <span class="step-icon">↗</span>
+
+                        <h3>Conecte-se</h3>
+
+                        <p>
+                            Conheça as opções e entre em contato
+                            diretamente com os negócios.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card">
+
+                        <span class="step-number">03</span>
+
+                        <span class="step-icon">✳</span>
+
+                        <h3>Valorize</h3>
+
+                        <p>
+                            Apoie empreendedores e fortaleça
+                            a economia local.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CADASTRO DE EMPREENDEDORES -->
+
+        <section class="register-section section-padding" id="cadastro">
+
+            <div class="container register-grid">
+
+                <div class="register-content">
+
+                    <span class="eyebrow">
+                        SUA MARCA TEM ESPAÇO AQUI
+                    </span>
+
+                    <h2>
+                        Vamos colocar
+                        seu negócio no
+                        <span>mapa?</span>
+                    </h2>
+
+                    <p>
+                        Conte um pouco sobre sua empresa e dê
+                        o primeiro passo para fazer parte da
+                        nossa comunidade de empreendedores.
+                    </p>
+
+                    <div class="register-highlight">
+                        <span>✳</span>
+
+                        <p>
+                            Pequenos negócios.
+                            Grandes possibilidades.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <form class="register-form" id="business-form">
+
+                    <div class="form-heading">
+
+                        <span>CADASTRO DE INTERESSE</span>
+
+                        <h3>Apresente seu negócio.</h3>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-owner">
+                            Seu nome *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-owner"
+                            name="responsavel"
+                            placeholder="Como podemos chamar você?"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-name">
+                            Nome do negócio *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-name"
+                            name="negocio"
+                            placeholder="Nome da sua empresa"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="business-category">
+                                Categoria *
+                            </label>
+
+                            <select
+                                id="business-category"
+                                name="categoria"
+                                required
+                            >
+
+                                <option value="">Selecione</option>
+                                <option value="gastronomia">Gastronomia</option>
+                                <option value="beleza">Beleza e estética</option>
+                                <option value="servicos">Serviços</option>
+                                <option value="comercio">Comércio</option>
+                                <option value="tecnologia">Tecnologia</option>
+                                <option value="saude">Saúde e bem-estar</option>
+                                <option value="outros">Outros</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="business-city">
+                                Cidade *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="business-city"
+                                name="cidade"
+                                placeholder="Sua cidade"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-whatsapp">
+                            WhatsApp para contato *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="business-whatsapp"
+                            name="whatsapp"
+                            placeholder="(00) 00000-0000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-description">
+                            Conte um pouco sobre seu negócio *
+                        </label>
+
+                        <textarea
+                            id="business-description"
+                            name="descricao"
+                            rows="4"
+                            placeholder="O que sua empresa oferece?"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <label class="form-consent">
+
+                        <input
+                            type="checkbox"
+                            name="consentimento"
+                            required
+                        >
+
+                        <span>
+                            Autorizo o uso destas informações para
+                            contato sobre o cadastro do meu negócio.
+                        </span>
+
+                    </label>
+
+
+                    <button type="submit" class="button button-primary form-submit">
+
+                        Enviar interesse
+                        <span>↗</span>
+
+                    </button>
+
+
+                    <p class="form-disclaimer">
+                        Este é um formulário demonstrativo.
+                        O envio real será configurado posteriormente.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERGUNTAS FREQUENTES -->
+
+        <section class="faq-section section-padding">
+
+            <div class="container faq-container">
+
+                <div class="faq-heading">
+
+                    <span class="eyebrow">DÚVIDAS FREQUENTES</span>
+
+                    <h2>
+                        Algumas respostas
+                        <span>importantes.</span>
+                    </h2>
+
+                    <p>
+                        Entenda melhor como funciona o Negócios Locais.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-list">
+
+                    <details class="faq-item">
+
+                        <summary>
+                            O que é o Negócios Locais?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            É uma plataforma criada para aproximar
+                            consumidores, empreendedores e prestadores
+                            de serviços, valorizando os negócios da região.
+                        </p>
+
+                    </details>
+
+
+                    <details class="faq-item">
+
+                        <summary>
+                            Quem pode cadastrar um negócio?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            Pequenos empreendedores, comerciantes,
+                            profissionais independentes e empresas
+                            de diferentes segmentos.
+                        </p>
+
+                    </details>
+
+
+                    <details class="faq-item">
+
+                        <summary>
+                            O cadastro já está funcionando?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            Esta versão é demonstrativa. O cadastro
+                            definitivo e o recebimento das informações
+                            serão disponibilizados após a implementação
+                            do sistema de gerenciamento.
+                        </p>
+
+                    </details>
+
+
+                    <details class="faq-item">
+
+                        <summary>
+                            Como posso entrar em contato com um negócio?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            A proposta é permitir que os visitantes
+                            encontrem as informações e os canais de
+                            atendimento disponibilizados por cada empresa.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAMADA FINAL -->
+
+        <section class="final-cta">
+
+            <div class="container final-cta-content">
+
+                <span class="eyebrow">
+                    O FUTURO TAMBÉM É LOCAL
+                </span>
+
+                <h2>
+                    Quando o local cresce,
+                    <span>todos crescem.</span>
+                </h2>
+
+                <p>
+                    Descubra, conecte-se e faça parte dessa transformação.
+                </p>
+
+                <a href="#negocios" class="button button-light">
+                    Descobrir negócios ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="brand footer-logo">
+
+                    <span class="brand-icon">NL.</span>
+
+                    <span class="brand-name">
+                        NEGÓCIOS
+                        <strong>LOCAIS</strong>
+                    </span>
+
+                </a>
+
+                <p>
+                    Conectando pessoas, fortalecendo negócios
+                    e valorizando comunidades.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <strong>EXPLORAR</strong>
+
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#negocios">Negócios</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <strong>EMPREENDEDORES</strong>
+
+                <a href="#sobre">Como funciona</a>
+                <a href="#cadastro">Cadastrar negócio</a>
+                <a href="#faq">Perguntas frequentes</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <strong>GDT FUSCA</strong>
+
+                <a href="../index.html">Página inicial</a>
+                <span>Gestão · Design · Tendência</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 NEGÓCIOS LOCAIS. TODOS OS DIREITOS RESERVADOS.
+            </span>
+
+            <span>
+                UMA CRIAÇÃO GDT FUSCA.
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

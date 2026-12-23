@@ -1,0 +1,469 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Entre em contato com o Forno & Basilico. Envie dúvidas, sugestões e elogios.">
+
+    <title>Contato | Forno & Basilico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✦</span>
+            <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+            <small>PIZZERIA ARTIGIANALE</small>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Início</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="index.html#historia">Nossa história</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <a href="cardapio.html" class="header-button">
+            Fazer pedido +
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menu">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main>
+
+        <!-- BANNER -->
+
+        <section class="menu-banner contact-banner">
+
+            <span class="eyebrow">SIAMO QUI PER TE</span>
+
+            <h1>Vamos conversar?</h1>
+
+            <p>
+                Dúvidas, sugestões ou apenas vontade de falar
+                sobre uma boa pizza? Estamos por aqui.
+            </p>
+
+        </section>
+
+
+        <!-- ÁREA DE CONTATO -->
+
+        <section class="contact-section">
+
+            <div class="contact-intro">
+
+                <span class="eyebrow dark">
+                    ENTRE EM CONTATO
+                </span>
+
+                <h2>
+                    Será um prazer receber sua mensagem.
+                </h2>
+
+                <p>
+                    No Forno & Basilico, cada detalhe importa.
+                    Queremos que sua experiência seja especial
+                    desde o primeiro contato.
+                </p>
+
+                <p class="required-notice">
+                    <span class="required-star">*</span>
+                    Campos de preenchimento obrigatório.
+                </p>
+
+            </div>
+
+
+            <div class="contact-layout">
+
+
+                <!-- INFORMAÇÕES DA PIZZARIA -->
+
+                <section class="contact-info">
+
+                    <div class="contact-info-card">
+
+                        <span class="contact-icon">⌖</span>
+
+                        <div>
+                            <h3>Onde estamos</h3>
+
+                            <p>
+                                Tatuí – São Paulo<br>
+                                Endereço demonstrativo
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-info-card">
+
+                        <span class="contact-icon">◷</span>
+
+                        <div>
+                            <h3>Horário de funcionamento</h3>
+
+                            <p>
+                                Terça a domingo<br>
+                                18h às 23h
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-info-card">
+
+                        <span class="contact-icon">✉</span>
+
+                        <div>
+                            <h3>Atendimento</h3>
+
+                            <p>
+                                Envie sua mensagem pelo formulário
+                                ao lado.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- REDES SOCIAIS -->
+
+                    <div class="contact-social">
+
+                        <h3>Continue conectado</h3>
+
+                        <button
+                            type="button"
+                            class="social-button demo-button"
+                            data-message="Instagram demonstrativo do Forno & Basilico.">
+
+                            Instagram ↗
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="social-button demo-button"
+                            data-message="WhatsApp demonstrativo. Nenhuma conversa real será iniciada.">
+
+                            WhatsApp ↗
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FORMULÁRIO -->
+
+                <section class="contact-form-card">
+
+                    <h3>Envie uma mensagem</h3>
+
+                    <p>
+                        Preencha os campos abaixo.
+                        Será um prazer ouvir você!
+                    </p>
+
+
+                    <form
+                        id="contact-form"
+                        action="/api/sugestoes"
+                        method="POST"
+                        accept-charset="UTF-8">
+
+
+                        <!-- NOME -->
+
+                        <label for="contact-name">
+                            Seu nome
+                            <span class="required-star">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-name"
+                            name="name"
+                            placeholder="Como podemos chamar você?"
+                            autocomplete="name"
+                            minlength="2"
+                            maxlength="100"
+                            required
+                        >
+
+
+                        <!-- E-MAIL -->
+
+                        <label for="contact-email">
+                            Seu e-mail
+                            <span class="required-star">*</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-email"
+                            name="email"
+                            placeholder="voce@email.com"
+                            autocomplete="email"
+                            maxlength="150"
+                            required
+                        >
+
+
+                        <!-- ASSUNTO -->
+
+                        <label for="contact-subject">
+                            Assunto
+                            <span class="required-star">*</span>
+                        </label>
+
+                        <select
+                            id="contact-subject"
+                            name="subject"
+                            required>
+
+                            <option value="" disabled selected>
+                                Selecione um assunto
+                            </option>
+
+                            <option value="Dúvida">
+                                Dúvida
+                            </option>
+
+                            <option value="Sugestão">
+                                Sugestão
+                            </option>
+
+                            <option value="Elogio">
+                                Elogio
+                            </option>
+
+                            <option value="Reclamação">
+                                Reclamação
+                            </option>
+
+                            <option value="Outro">
+                                Outro assunto
+                            </option>
+
+                        </select>
+
+
+                        <!-- MENSAGEM -->
+
+                        <label for="contact-message">
+                            Sua mensagem
+                            <span class="required-star">*</span>
+                        </label>
+
+                        <textarea
+                            id="contact-message"
+                            name="message"
+                            rows="5"
+                            minlength="5"
+                            maxlength="2000"
+                            placeholder="Escreva sua mensagem..."
+                            required
+                        ></textarea>
+
+
+                        <!-- BOTÃO -->
+
+                        <button
+                            type="submit"
+                            class="button button-red contact-submit">
+
+                            Enviar mensagem →
+
+                        </button>
+
+
+                        <small class="contact-disclaimer">
+                            Seus dados serão utilizados exclusivamente
+                            para o atendimento da sua mensagem.
+                        </small>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo footer-logo">
+
+                <span class="logo-icon">✦</span>
+
+                <span>
+                    FORNO <span class="logo-and">&</span> BASILICO
+                </span>
+
+                <small>PIZZERIA ARTIGIANALE</small>
+
+            </a>
+
+            <p>
+                Uma experiência italiana, do forno à sua casa.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <strong>Explore</strong>
+
+            <a href="index.html">Início</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="contato.html">Contato</a>
+
+        </div>
+
+
+        <div class="footer-social">
+
+            <strong>Encontre-nos</strong>
+
+            <button
+                class="social-button demo-button"
+                data-message="Instagram fictício: esta página é uma demonstração.">
+
+                Instagram ↗
+
+            </button>
+
+            <button
+                class="social-button demo-button"
+                data-message="WhatsApp fictício: nenhum contato real será iniciado.">
+
+                WhatsApp ↗
+
+            </button>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Forno & Basilico. Projeto demonstrativo.
+            </span>
+
+            <span>
+                Desenvolvido por GDT Fusca ✦
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- MODAL DE DEMONSTRAÇÃO -->
+
+    <div
+        class="modal"
+        id="demo-modal"
+        aria-hidden="true">
+
+        <div
+            class="modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-title">
+
+            <button
+                class="modal-close"
+                id="modal-close"
+                aria-label="Fechar">
+
+                ×
+
+            </button>
+
+            <span class="modal-icon">✦</span>
+
+            <h2 id="modal-title">
+                Só um momento!
+            </h2>
+
+            <p id="modal-message">
+                Este é apenas um modelo de portfólio.
+            </p>
+
+            <button
+                class="button button-green"
+                id="modal-ok">
+
+                Entendi!
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT GERAL -->
+
+    <script src="script.js"></script>
+
+<script>
+const contactForm = document.getElementById("contact-form");
+
+contactForm?.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!contactForm.reportValidity()) {
+        return;
+    }
+
+    // Redirecionamento demonstrativo
+    window.location.href = "agradecimento.html";
+
+});
+</script>
+
+</body>
+
+</html>

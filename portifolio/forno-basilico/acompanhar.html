@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acompanhe seu pedido no Forno & Basilico.">
+
+    <title>Acompanhar Pedido | Forno & Basilico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">✦</span>
+        <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+        <small>PIZZERIA ARTIGIANALE</small>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="index.html#historia">Nossa história</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <a href="cardapio.html" class="header-button">
+        Fazer novo pedido +
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle"
+        aria-label="Abrir menu">☰</button>
+</header>
+
+
+    <main class="container tracking-page">
+
+        <section class="tracking-card">
+
+            <div class="tracking-icon">🍕</div>
+
+            <p class="section-label">FORNO & BASILICO</p>
+
+            <h1>Seu pedido está a caminho da cozinha!</h1>
+
+            <p class="tracking-message">
+                Recebemos seu pedido e nossa equipe já está se preparando
+                para oferecer uma experiência deliciosa.
+            </p>
+
+            <div class="delivery-estimate">
+                <span>PREVISÃO DE ENTREGA</span>
+
+                <strong id="delivery-estimate">
+                    Calculando...
+                </strong>
+
+                <small id="order-time">
+                    Consultando horário do pedido...
+                </small>
+            </div>
+
+            <div class="tracking-steps">
+
+                <div class="tracking-step active">
+                    <div class="step-icon">✓</div>
+
+                    <div>
+                        <h3>Pedido recebido</h3>
+                        <p>Seu pedido chegou até nós.</p>
+                    </div>
+                </div>
+
+                <div class="tracking-step">
+                    <div class="step-icon">👨‍🍳</div>
+
+                    <div>
+                        <h3>Em preparação</h3>
+                        <p>Nossas pizzas estão sendo preparadas.</p>
+                    </div>
+                </div>
+
+                <div class="tracking-step">
+                    <div class="step-icon">🛵</div>
+
+                    <div>
+                        <h3>Saiu para entrega</h3>
+                        <p>Em breve, sua pizza estará com você!</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="../index.html" class="btn btn-primary tracking-home">
+                Retornar à página inicial
+            </a>
+
+            <p class="tracking-footer">
+                Obrigado por escolher o Forno & Basilico ❤️
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

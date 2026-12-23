@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu pedido | Forno & Basilico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">✦</span>
+        <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+        <small>PIZZERIA ARTIGIANALE</small>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="index.html#historia">Nossa história</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <a href="cardapio.html" class="header-button">Adicionar mais itens +</a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+</header>
+
+
+<main>
+
+    <section class="menu-banner order-banner">
+        <span class="eyebrow">IL TUO ORDINE</span>
+        <h1>Seu pedido.</h1>
+        <p>Confira suas escolhas e prepare-se para uma experiência deliciosa.</p>
+    </section>
+
+
+    <section class="order-section">
+
+        <div class="order-heading">
+            <div>
+                <span class="eyebrow dark">QUASE LÁ!</span>
+                <h2>Finalize sua seleção</h2>
+            </div>
+
+            <a href="cardapio.html" class="text-link">← Voltar ao cardápio</a>
+        </div>
+
+
+        <div class="order-layout">
+
+            <!-- PRODUTOS -->
+            <section class="order-products">
+                <h3>Seu carrinho</h3>
+
+                <div id="order-items"></div>
+
+                <div id="empty-cart" class="empty-cart" hidden>
+                    <span>🍕</span>
+                    <h3>Seu carrinho está vazio</h3>
+                    <p>Que tal escolher uma pizza deliciosa?</p>
+                    <a href="cardapio.html" class="button button-green">
+                        Explorar cardápio
+                    </a>
+                </div>
+            </section>
+
+
+            <!-- ENTREGA E PAGAMENTO -->
+            <section class="order-details">
+
+                <h3>Entrega</h3>
+
+                
+<form id="checkout-form" novalidate>
+
+    <label for="customer-name">
+        Nome completo <span class="required-star">*</span>
+    </label>
+    <input id="customer-name" name="name" type="text"
+        placeholder="Seu nome completo" autocomplete="name" required>
+
+    <label for="customer-phone">
+        Telefone / WhatsApp <span class="required-star">*</span>
+    </label>
+    <input id="customer-phone" name="phone" type="tel"
+        placeholder="(15) 99999-9999" maxlength="15"
+        autocomplete="tel" inputmode="numeric" required>
+
+    <label for="customer-cep">
+        CEP <span class="required-star">*</span>
+    </label>
+
+    <div class="cep-row">
+        <input id="customer-cep" name="cep" type="text"
+            placeholder="00000-000" maxlength="9"
+            inputmode="numeric" autocomplete="postal-code" required>
+
+        <button type="button" id="cep-button">Buscar CEP</button>
+    </div>
+
+    <div id="cep-status" class="cep-status" aria-live="polite"></div>
+
+    <label for="customer-address">
+        Rua / Avenida <span class="required-star">*</span>
+    </label>
+    <input id="customer-address" name="address" type="text"
+        placeholder="Preenchido automaticamente pelo CEP"
+        autocomplete="street-address" required>
+
+    <label for="customer-neighborhood">
+        Bairro <span class="required-star">*</span>
+    </label>
+    <input id="customer-neighborhood" name="neighborhood"
+        type="text" placeholder="Preenchido automaticamente pelo CEP"
+        required>
+
+    <div class="address-row">
+
+        <div>
+            <label for="customer-number">
+                Número <span class="required-star">*</span>
+            </label>
+            <input id="customer-number" name="number"
+                type="text" placeholder="Nº" required>
+        </div>
+
+        <div>
+            <label for="customer-complement">
+                Complemento <span class="optional-label">(opcional)</span>
+            </label>
+            <input id="customer-complement" name="complement"
+                type="text" placeholder="Apto, casa...">
+        </div>
+
+    </div>
+
+    <label for="customer-reference">
+        Ponto de referência <span class="optional-label">(opcional)</span>
+    </label>
+    <input id="customer-reference" name="reference"
+        type="text" placeholder="Próximo a...">
+
+    <div class="payment-divider"></div>
+
+    <h3>Forma de pagamento</h3>
+
+    <label class="payment-option">
+        <input type="radio" name="payment" value="Pix" checked required>
+        <span>Pix</span>
+    </label>
+
+    <label class="payment-option">
+        <input type="radio" name="payment" value="Cartão de crédito">
+        <span>Cartão de crédito</span>
+    </label>
+
+    <label class="payment-option">
+        <input type="radio" name="payment" value="Cartão de débito">
+        <span>Cartão de débito</span>
+    </label>
+
+    <label class="payment-option">
+        <input type="radio" name="payment" value="Dinheiro">
+        <span>Dinheiro</span>
+    </label>
+
+    <div class="payment-divider"></div>
+
+    <h3>Resumo do pedido</h3>
+
+    <div class="summary-line">
+        <span>Subtotal</span>
+        <strong id="subtotal">R$ 0,00</strong>
+    </div>
+
+    <div class="summary-line">
+        <span>Entrega</span>
+        <strong id="delivery-fee">R$ 0,00</strong>
+    </div>
+
+    <div class="summary-line total-line">
+        <span>Total</span>
+        <strong id="order-total">R$ 0,00</strong>
+    </div>
+
+    <p class="demo-disclaimer">
+        Este é um pedido fictício. Nenhum pagamento ou entrega será realizado.
+    </p>
+
+    <button type="submit" class="button button-red checkout-button"
+        id="checkout-button">
+        Simular pedido →
+    </button>
+
+</form>
+
+
+            </section>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">
+            <span class="logo-icon">✦</span>
+            <span>FORNO <span class="logo-and">&</span> BASILICO</span>
+            <small>PIZZERIA ARTIGIANALE</small>
+        </a>
+        <p>Uma experiência italiana, do forno à sua casa.</p>
+    </div>
+
+    <div class="footer-links">
+        <strong>Explore</strong>
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="pedido.html">Pedidos</a>
+        <a href="contato.html">Contato</a>
+    </div>
+
+    <div class="footer-social">
+        <strong>Encontre-nos</strong>
+        <button class="social-button demo-button" data-message="Instagram fictício: esta página é uma demonstração.">Instagram ↗</button>
+        <button class="social-button demo-button" data-message="WhatsApp fictício: nenhum contato real será iniciado.">WhatsApp ↗</button>
+        <button class="social-button demo-button" data-message="As avaliações do Google são demonstrativas.">Avalie-nos ↗</button>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Forno & Basilico. Projeto demonstrativo.</span>
+        <span>Desenvolvido por GDT Fusca ✦</span>
+    </div>
+
+</footer>
+
+
+<div class="modal" id="demo-modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+        <span class="modal-icon">✦</span>
+        <h2 id="modal-title">Só um momento!</h2>
+        <p id="modal-message">Este é apenas um modelo de portfólio.</p>
+        <button class="button button-green" id="modal-ok">Entendi!</button>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
